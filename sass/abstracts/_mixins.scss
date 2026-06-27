@@ -1,0 +1,41 @@
+@use './variables' as var;
+
+// Mobile Firts
+@mixin breakpoint($point) {
+
+  @if $point == tablet {
+    @media (max-width: var.$bp-tablet) {
+      @content;
+    }
+  }
+
+  @else if $point == tablet-horizontal {
+    @media (max-width: var.$bp-tablet-horizontal) {
+      @content;
+    }
+  }
+
+  @else if $point == desktop {
+    @media (max-width: var.$bp-desktop) {
+      @content;
+    }
+  }
+
+  @else if $point == desktopxl {
+    @media (max-width: var.$bp-desktop-xl) {
+      @content;
+    }
+  }
+
+  @else if $point == desktopxxl {
+    @media (max-width: var.$bp-desktop-xxl) {
+      @content;
+    }
+  }
+}
+
+@mixin reset-list() {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

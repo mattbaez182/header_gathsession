@@ -1,0 +1,27 @@
+@use '../abstracts/abstracts' as abs;
+
+.header__nav {
+    ul {
+        display: flex;
+        gap: 45px;
+        margin-right: 150px;
+        li {
+            @include abs.reset-list();
+            a {
+                text-decoration: none;
+                color: abs.$grey;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    height: 2px;
+                    background-color: abs.$pink-red;
+                    border-radius: 6px;
+                    width: 32px;
+                    top: 64px;
+                    left: 55.4%;
+                }
+            }
+        }
+    }
+}
+    

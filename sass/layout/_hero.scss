@@ -1,0 +1,104 @@
+@use '../abstracts/abstracts' as abs;
+
+.hero {
+    display: flex;
+    max-width: 100%;
+    .hero__content {
+        width: 48%;
+        h1.hero__title {
+            width: 700px;
+            margin-top: 90px;
+            font-size: 75px;
+            font-weight: 700;
+            color: white;
+            font-family: abs.$secondary-font;
+        }
+        p.hero__subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            line-height: 35px;
+            color: abs.$grey;
+            width: 570px;
+            margin-top: 20px;
+        }
+        .hero_btn {
+            margin-top: 23px;
+            display: flex;
+            .btn__get {
+                color: white;
+                font-size: 15px;
+                font-weight: 400;
+                text-decoration: none;
+                background-color: abs.$pink-red;
+                padding: 15px 50px;
+                border-top-left-radius: 14px;
+                border-top-right-radius: 14px;
+                border-bottom-right-radius: 14px;
+                margin-right: 28px;
+            }
+            .btn__more {
+                color: white;
+                font-size: 15px;
+                font-weight: 600;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+        }
+        .hero__feature {
+            display: flex;
+            gap: 45px;
+            margin-top: 130px;
+            .art__feature {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                img {
+                    width: 55px;
+                    background-color: #464751;
+                    padding: 10px 10px;
+                    box-sizing: border-box;
+                    border-radius: 15px;
+                }
+                p {
+                    width: 100px;
+                    color: white;
+                    font-size: 17px;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+    .hero__img {
+        width: 52%;
+        margin-top: 50px;
+        margin-left: 20px;
+        position: relative;
+        .ellipse {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            &::before {
+                content: "";
+                position: absolute;
+                width: 980px;
+                height: 980px;
+                border: 2px solid grey;
+                border-radius: 50%;
+                bottom: -48%;
+                right: -38%;
+            }
+            &::after {
+                content: "";
+                position: absolute;
+                width: 650px;
+                height: 650px;
+                border: 2px solid grey;
+                border-radius: 50%;
+                bottom: -38%;
+                right: -24%;
+            }
+        }    
+    }
+}
